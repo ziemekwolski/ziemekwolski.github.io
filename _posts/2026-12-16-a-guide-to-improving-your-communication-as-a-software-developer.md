@@ -12,9 +12,14 @@ hero-image-source: https://unsplash.com/@headwayio
 
 # A guide to improving your communication as a software developer
 
-Many software developers I’ve worked with assume that the other person has all the context.
+<div style="text-align: center; margin: 10px;">
+	<img src="/assets/images/posts/2026-12-16-a-guide-to-improving-your-communication-as-a-software-developer/img-6181-large.jpg">
+</div>
 
-That’s a crucial mistake.
+
+*Many software developers I’ve worked with assume that the other person has all the context.*
+
+*That’s a crucial mistake.*
 
 It leads to communication gaps and confusion, which are often followed by questions about what you’re talking about.
 
@@ -24,7 +29,7 @@ I learned this some time ago after hearing that my communication needed to be be
 
 So, I took a page from Barbara Minto's Pyramid Principle and modified it slightly. For me, this helped reduce the number of follow-up questions and the amount of back and forth in my communications.
 
-Step 1 - Super high level
+### Step 1 - Super high level
 
 Assuming I knew nothing about your project, can you summarize it in one or two sentences?
 
@@ -32,7 +37,7 @@ Try using this format: I’m working on X for Y to solve Z.
 
 “I’m working on a data analysis project for the client to solve their revenue reporting problem.”
 
-Step 2 - One level deeper
+### Step 2 - One level deeper
 
 What part of the project are you focusing on now?
 
@@ -42,7 +47,7 @@ Try: “We’re working on the document upload right now. The uploaded documents
 
 Notice I didn’t use OCR or API in the language above in order to cater to the right audience.
 
-Step 3 - Zoom into the particular problem
+### Step 3 - Zoom into the particular problem
 
 Lastly, you are at the bottom layer of the pyramid!
 
